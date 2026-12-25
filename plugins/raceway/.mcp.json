@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "raceway-public": {
+      "type": "http",
+      "url": "https://console.racewayresearch.com/mcp"
+    }
+  }
+}

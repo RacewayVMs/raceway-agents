@@ -1,0 +1,12 @@
+{
+  "name": "raceway",
+  "version": "1.0.0",
+  "description": "Check Mac availability and follow an iOS build through a failing test and a verified fix.",
+  "author": { "name": "Raceway Research", "url": "https://racewayresearch.com" },
+  "homepage": "https://racewayresearch.com/install",
+  "privacyPolicyUrl": "https://racewayresearch.com/privacy",
+  "documentationUrl": "https://racewayresearch.com/install",
+  "icon": "./assets/icon.png",
+  "license": "MIT",
+  "keywords": ["macos", "xcode", "ios", "xctest", "simulator"]
+}

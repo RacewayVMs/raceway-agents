@@ -1,0 +1,12 @@
+{
+  "name": "raceway-research",
+  "owner": { "name": "Raceway Research" },
+  "description": "Raceway tools and a guide to running iOS builds and tests.",
+  "plugins": [
+    {
+      "name": "raceway",
+      "source": "./plugins/raceway",
+      "description": "Check Mac availability and follow an iOS build through a failing test and a verified fix."
+    }
+  ]
+}

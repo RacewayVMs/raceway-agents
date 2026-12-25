@@ -1,0 +1,12 @@
+{
+  "name": "raceway-research",
+  "interface": { "displayName": "Raceway Research" },
+  "plugins": [
+    {
+      "name": "raceway",
+      "source": { "source": "local", "path": "./plugins/raceway" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "raceway-public": {
+      "type": "streamable-http",
+      "url": "https://console.racewayresearch.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "raceway",
+  "version": "1.0.0",
+  "description": "Check Mac availability and follow an iOS build through a failing test and a verified fix.",
+  "author": { "name": "Raceway Research", "url": "https://racewayresearch.com" },
+  "homepage": "https://racewayresearch.com/install",
+  "license": "MIT",
+  "keywords": ["macos", "xcode", "ios", "xctest", "simulator"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Raceway",
+        "brandColor": "#FF854C",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
+        "shortDescription": "Check Mac availability and plan an iOS test run",
+        "longDescription": "Look up the current day price and get a browser link to rent a Mac. Follow the iOS guide to compile, isolate a failing test and check a repair. Remote execution requires separate local setup.",
+        "developerName": "Raceway Research",
+        "category": "Developer Tools",
+        "capabilities": ["Read"],
+        "websiteURL": "https://racewayresearch.com/install",
+        "privacyPolicyURL": "https://racewayresearch.com/privacy",
+        "defaultPrompt": [
+          "Check the current price and availability of a Raceway Mac.",
+          "Help me reproduce a failing XCTest on my existing Raceway Mac."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.racewayresearch/macos",
+  "title": "Raceway Research | macOS VMs",
+  "description": "Check Apple silicon Mac availability for Xcode and get a 24-hour rental link for human review.",
+  "version": "1.0.0",
+  "websiteUrl": "https://racewayresearch.com/install",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://console.racewayresearch.com/mcp"
+    }
+  ]
+}
