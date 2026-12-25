@@ -12,7 +12,7 @@ python3 -I raceway_check.py ./MyApp
 
 On Windows, run `py -3 -I .\raceway_check.py ".\My App"` in PowerShell.
 
-For a small example, [download Orbit](https://racewayresearch.com/downloads/orbit.zip) and extract it into a folder named `Orbit`. Run `python3 -I raceway_check.py ./Orbit` from the folder containing the script. Look for these lines.
+For a small example, [download Orbit](https://raceway.sh/downloads/orbit.zip) and extract it into a folder named `Orbit`. Run `python3 -I raceway_check.py ./Orbit` from the folder containing the script. Look for these lines.
 
 ```text
 Orbit.xcodeproj
@@ -28,7 +28,7 @@ xcodebuild -project ./Orbit.xcodeproj -scheme Orbit -destination 'generic/platfo
 xcodebuild -project ./Orbit.xcodeproj -scheme Orbit -showdestinations
 ```
 
-For tests, choose an available iOS Simulator from that list, set `DEVICE_ID` to its ID in the same shell, then paste the test command. Orbit has one deliberately failing assertion. Two items at 350 cents should cost 700 cents, but the example returns 352. The [Simulator walkthrough](https://racewayresearch.com/ios-simulator) shows how to run the test and fix it.
+For tests, choose an available iOS Simulator from that list, set `DEVICE_ID` to its ID in the same shell, then paste the test command. Orbit has one deliberately failing assertion. Two items at 350 cents should cost 700 cents, but the example returns 352. The [Simulator walkthrough](https://raceway.sh/ios-simulator) shows how to run the test and fix it.
 
 ## Pick a target
 
@@ -58,7 +58,7 @@ The ZIP contains **all tracked files under the selected folder** as they appear 
 
 The export rejects links, submodules, conflicting names, unresolved Git LFS pointers, common key and signing files, and several credential patterns. These checks can miss sensitive data. Review files before sharing them. The ZIP is unencrypted. A successful export prints its SHA-256 digest and never overwrites an existing file.
 
-Limits are 8,000 files, 64 MiB of source and 8 MiB compressed. Nothing is uploaded. You can use any Mac with Xcode, or [rent a Mac from Raceway](https://racewayresearch.com/rent-a-mac) and choose the ZIP in the browser terminal's Files panel. See the guides for [Linux](https://racewayresearch.com/xcode-on-linux) and [Windows](https://racewayresearch.com/xcode-on-windows).
+Limits are 8,000 files, 64 MiB of source and 8 MiB compressed. Nothing is uploaded. You can use any Mac with Xcode, or [rent a Mac from Raceway](https://raceway.sh/rent-a-mac) and choose the ZIP in the browser terminal's Files panel. See the guides for [Linux](https://raceway.sh/xcode-on-linux) and [Windows](https://raceway.sh/xcode-on-windows).
 
 ## Development
 

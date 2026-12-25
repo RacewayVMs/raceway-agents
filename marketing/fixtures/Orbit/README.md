@@ -58,4 +58,4 @@ xcrun simctl shutdown "$device" && \
 
 The cart and XCTest ran with Swift 6.2.1 on Linux. The original test failed with 352 versus 700 and passed after the one-line fix. The project and shared scheme were checked with Xcodeproj and a second project parser. On a separate Mac, Xcode 26.3 (17C529) with the iOS Simulator 26.2 SDK built Orbit.app for arm64 and x86_64. A new iPhone 16 simulator booted on the iOS 26.3 runtime. We stopped at the memory check before running XCTest in Simulator. The Raceway image uses Xcode 26.6 and the iOS 26.5 runtime. We haven’t run this sample on that image.
 
-[Build from Linux](https://racewayresearch.com/xcode-on-linux) · [Run the Simulator test](https://racewayresearch.com/ios-simulator)
+[Build from Linux](https://raceway.sh/xcode-on-linux) · [Run the Simulator test](https://raceway.sh/ios-simulator)

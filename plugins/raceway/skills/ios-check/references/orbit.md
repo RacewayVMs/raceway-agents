@@ -1,6 +1,6 @@
 # Find a two-coffee bug with one XCTest
 
-Use this exercise only when requested. [Orbit](https://racewayresearch.com/downloads/orbit.zip) is a SwiftUI sample with one intentionally incorrect calculation. No Apple account, signing or network access inside the VM is required. The user reviews the archive and places `orbit.zip` in the guest's `~/Transfers` through Files or an approved upload.
+Use this exercise only when requested. [Orbit](https://raceway.sh/downloads/orbit.zip) is a SwiftUI sample with one intentionally incorrect calculation. No Apple account, signing or network access inside the VM is required. The user reviews the archive and places `orbit.zip` in the guest's `~/Transfers` through Files or an approved upload.
 
 Run the blocks in the guest. Each block starts a new shell. In blocks after the first, replace `orbit.ABC123` with the actual directory name printed in step 1. Use a trusted directory under your guest home. Don't paste arbitrary tool output into shell commands.
 
@@ -36,7 +36,7 @@ xcodebuild -project Orbit.xcodeproj -scheme Orbit -showdestinations
 )
 ```
 
-Choose an available iPhone Simulator listed by the scheme. Replace `SIMULATOR-UDID` below with its UUID. A generic build destination can't run tests. If no suitable device exists, consult the [Simulator guide](https://racewayresearch.com/ios-simulator) and ask before creating one.
+Choose an available iPhone Simulator listed by the scheme. Replace `SIMULATOR-UDID` below with its UUID. A generic build destination can't run tests. If no suitable device exists, consult the [Simulator guide](https://raceway.sh/ios-simulator) and ask before creating one.
 
 ## 3. Run just the failing test
 
